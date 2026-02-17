@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+   width: 400px;
+   /* height: 490px; */
+   padding: 25px;
+    position: relative;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    overflow: hidden;
+    border-radius: 18px;
+    transition: 0.6s ease-out;
+    
+}
+
+.search-box{
+    display: flex;
+    align-items: center;
+    height: min-content;
+    justify-content: space-between;
+    gap: 12px;
+    font-family: arial;
+    width: 100%;
+   
+}
+
+::placeholder { color: rgba(255,255,255,0.7); }
+
+
+.search-box input{
+    height: 3.2rem;
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+    background: transparent;
+    font-family: 'Caveat', cursive;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    letter-spacing: 2px;
+    flex: 1;
+}
+
+.search-box button{
+    border: none;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: black;
+    font-size: 18px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+.search-box button:hover{
+    color: #0c0c0c;
+    background-color: #f1efef;
+    
+    
+}
+
+.search-box .fa-location-dot{
+    color: red;
+    font-size: 20px;
+}
+
+.weather-box{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.weather-box img{
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+.temperature{
+    font-size: 4rem;
+    font-weight: 800;
+    color: #06283D;
+}
+
+.description{
+    font-size: 20px;
+    font-weight: 500;
+    color: #06283D;
+    margin-top: -10px;
+}
+
+.weather-details{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.weather-details .humidity,
+.weather-details .wind-speed{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.weather-details i{
+    font-size: 26px;
+    color: #06283D;
+}
+
+.humidity-value,
+.wind-value{
+    font-size: 18px;
+    font-weight: 600;
+    color: #06283D;
+}
+
+
+
+
+
+
+
+
+
+

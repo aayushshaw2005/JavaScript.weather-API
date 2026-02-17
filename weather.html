@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Weather API</title>
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <div class="container">
+
+        <!-- upper search part -->
+    <div class="search-box">
+        <i class="fa-solid fa-location-dot"></i>
+        <input type="text" placeholder="Search for a city" id="city-input">
+
+       <button>
+        <i class="fa-solid fa-magnifying-glass"></i>
+       </button>
+    </div>
+
+    <!-- here upper part finished -->
+
+    <!-- This is where the miidle content place -->
+
+
+    <div class="weather-box">
+        <img class="weather-icon" src="" alt="weather-icon">
+
+        <p class="temperature"></p>
+        <p class="description"></p>
+
+        </div>
+
+        <!-- here it ends -->
+
+        <!-- Here bottom details start -->
+
+        <div class="weather-details">
+
+            <div class="humidity">
+                <i class="fa-solid fa-water"></i>
+                <p class="humidity-value"></p>
+               
+            </div>
+
+            <div class="wind-speed">
+                 <i class="fa-solid fa-wind"></i>
+                 <p class="wind-value"></p>
+            </div>
+        </div>
+        <!-- Here nottom details end -->
+
+
+        
+    </div>
+
+
+
+  
+    <script src="weather.js"></script>
+</body>
+</html>
